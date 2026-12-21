@@ -1,0 +1,19 @@
+{
+  "name": "featurepilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FeaturePilot — Ship features safely. Control every release.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "test": "npm run test --prefix server && npm run test --prefix client",
+    "test:server": "npm run test --prefix server",
+    "test:client": "npm run test --prefix client",
+    "seed:admin": "npm run seed:admin --prefix server",
+    "check:server": "npm run check --prefix server"
+  }
+}
