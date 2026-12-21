@@ -211,7 +211,7 @@ This repository includes a structured template in [docs/CODE0_USAGE.md](docs/COD
 ![FeaturePilot Dashboard](docs/screenshots/dashboard.png)
 
 ### Projects
-![FeaturePilot Projects](docs/screenshots/projects.jpg)
+![FeaturePilot Projects](docs/screenshots/projects.png)
 
 ### Environment API Keys
 ![FeaturePilot API Keys](docs/screenshots/api-keys.png)
