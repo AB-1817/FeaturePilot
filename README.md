@@ -197,14 +197,10 @@ See [docs/TESTING.md](docs/TESTING.md) for the testing strategy and recorded res
 
 ## AI Development Tool Usage & Code0
 
-This repository includes a structured template in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md) for recording 4 genuine Code0 VS Code extension checkpoints (`frigga.code0`):
+This repository includes a structured template in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md) for recording 3 genuine Code0 VS Code extension checkpoints (`frigga.code0`):
 1. Architecture review
 2. Feature evaluation engine review
 3. API validation and security review
-4. Testing and debugging
-
-No Code0 activities have been fabricated. Complete each entry only after running the actual session inside VS Code with Code0.
-
 ---
 
 ## Screenshots
