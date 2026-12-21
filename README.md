@@ -207,4 +207,11 @@ This repository includes a structured template in [docs/CODE0_USAGE.md](docs/COD
 
 ## Screenshots
 
-Screenshots of the running application (Login, Dashboard, Projects, Feature Flags, Evaluation Playground, Audit Logs, API Keys) can be captured once connected to a live MongoDB instance and added under `docs/screenshots/`.
+### Dashboard
+![FeaturePilot Dashboard](docs/screenshots/dashboard.png)
+
+### Projects
+![FeaturePilot Projects](docs/screenshots/projects.jpg)
+
+### Environment API Keys
+![FeaturePilot API Keys](docs/screenshots/api-keys.png)
