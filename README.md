@@ -47,6 +47,8 @@ FeaturePilot provides this control plane through a centralized dashboard and a d
 
 ## Architecture Overview
 
+![FeaturePilot Architecture](docs/architecture.svg)
+
 FeaturePilot uses a modular monolithic architecture with clear separation between routes, controllers, services, validators, middleware, and Mongoose models. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for full details and data flow diagrams.
 
 ```
